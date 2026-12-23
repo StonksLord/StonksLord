@@ -1,4 +1,1 @@
-## Hi there 👋
-
-- 🔭 I’m currently working on code
-- 🌱 I’m currently learning Django, JavaScript, Python
+## I like to build anything, whenever
